@@ -1,6 +1,6 @@
 ﻿URL				HTTP-метод	Описание														Контроллер			Метод контроллера
 							Сайты				
-/site/{id}			GET	    Извлечение сайта по указанному идентификатору					SiteController		get(...)
+/site/{id}			GET	    Извлечение сайта по указанному идентификатору					
 /site/	    		GET	    Извлечение всех сайтов											SiteController 		getAll(...)
 /site/	    		POST	Создание нового сайта, указанного в json						SiteController		add(...)
 /site/	    		PUT	    Обновление существующего сайта, указанного в json				SiteController		update(...)
@@ -18,6 +18,19 @@
 /keyword/			DELETE	Удаление существующего ключевого слова, указанного в json		KeywordController	remove(...)
 
 Сайты
+
 Извлечение сайта по указанному идентификатору:
+
     /site/{id}
+	
     Метод контроллера
+	
+	SiteController		get(...)
+	
+	Входные параметры
+	
+	id сайта
+	
+	Выходные параметры
+	
+	{id, name}
